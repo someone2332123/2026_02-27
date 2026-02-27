@@ -1,0 +1,4 @@
+Név/Életkor/Átlag
+Dani/16/4,5
+Nathan/18/1,1
+Gergő/16/4,01
